@@ -1,0 +1,9 @@
+attempt: 1
+seed: 53603270
+datasets: MSAD, UCF-Crime
+categories: Assault, Explosion, Fighting, RoadAccidents, Robbery, Shooting, Vandalism
+eligible REAL videos: 195
+selected: 12 real + 4 each from Grok, Sora 2, Veo 3.1, each generated video category-matched to one real video
+each scene (dataset/category/file name) used at most once
+draw attempts needed: 1
+total copied: 24

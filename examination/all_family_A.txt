@@ -1,0 +1,1479 @@
+===== V01 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 320
+[Track1]        ImageHeight                     : 240
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 320
+[Track1]        SourceImageHeight               : 240
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V01/Afamily/A_run1/V01_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=7 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_c
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 923 bytes
+    frame 87  size 2393
+    frame 90  size 2312
+    frame 147  size 1889
+    frame 151  size 2028
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 13,
+            "bit_rate": "167716",
+        "bit_rate": "170004",
+            "major_brand": "isom",
+IPPPPPPPBPPPPPPPPPPPBPPBPPPPPPPPPPPPBPPPBPPBPPPP
+
+===== V02 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 320
+[Track1]        ImageHeight                     : 240
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 320
+[Track1]        SourceImageHeight               : 240
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V02/Afamily/A_run1/V02_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=7 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_c
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 383 bytes
+    no P-frame reaches 2x the median
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 13,
+            "bit_rate": "48781",
+        "bit_rate": "51845",
+            "major_brand": "isom",
+IBBBPBPBPBBBPPBBBPBPPBBBPBBBPPPBPPBBBPBBBPBBBPBB
+
+===== V03 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 320
+[Track1]        ImageHeight                     : 240
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 320
+[Track1]        SourceImageHeight               : 240
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V03/Afamily/A_run1/V03_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=7 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_c
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 678.5 bytes
+    frame 45  size 1600
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 13,
+            "bit_rate": "74331",
+        "bit_rate": "77219",
+            "major_brand": "isom",
+IPPPPPPBPPBBBPBBBPBBBPBPPPPPPPPPPBBPPPBBBPBBBPBB
+
+===== V04 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 319
+[Track1]        ImageHeight                     : 240
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 320
+[Track1]        SourceImageHeight               : 240
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[Track1]        PixelAspectRatio                : 639:640
+[ItemList]      ContentCreateDate               : 0
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V04/Afamily/A_run1/V04_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=7 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_c
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 1142 bytes
+    frame 133  size 2421
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 13,
+            "bit_rate": "93812",
+        "bit_rate": "96954",
+            "major_brand": "isom",
+IBBBPBBPBBPBPBBPBPPBPBBBPBBBPBBBPBPBBBPBBPBBPBPB
+
+===== V05 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 320
+[Track1]        ImageHeight                     : 240
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 320
+[Track1]        SourceImageHeight               : 240
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[Track1]        PixelAspectRatio                : 1:1
+[ItemList]      ContentCreateDate               : 0
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V05/Afamily/A_run1/V05_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=7 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_c
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 308 bytes
+    frame 56  size 795
+    frame 80  size 659
+    frame 104  size 637
+    frame 128  size 939
+    frame 152  size 713
+    frame 177  size 636
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 13,
+            "bit_rate": "26840",
+        "bit_rate": "30026",
+            "major_brand": "isom",
+IBBBPBBBPBBBPBPBBBPBBBPBBBPBBBPBBBPBPBBBPBBBPBBB
+
+===== V06 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 1280
+[Track1]        ImageHeight                     : 720
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : ISO Media file produced by Google Inc. Created on: 12/20/2023.
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 1280
+[Track1]        SourceImageHeight               : 720
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[Track1]        PixelAspectRatio                : 1:1
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V06/Afamily/A_run1/V06_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=22 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_
+    container / stream writer tags:
+                "handler_name": "ISO Media file produced by Google Inc. Created on: 12/20/2023.",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 7238 bytes
+    frame 16  size 15160
+    frame 39  size 15536
+    frame 161  size 44113
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 31,
+            "bit_rate": "837145",
+        "bit_rate": "840226",
+            "major_brand": "isom",
+IBPPPPPBPPPPBPPBPPPPBPPBPBBBPPPBPBPBBPBPPBPBPBPP
+
+===== V07 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 320
+[Track1]        ImageHeight                     : 240
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 320
+[Track1]        SourceImageHeight               : 240
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V07/Afamily/A_run1/V07_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=7 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_c
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 535 bytes
+    frame 80  size 1175
+    frame 85  size 1070
+    frame 91  size 1128
+    frame 99  size 1080
+    frame 103  size 1183
+    frame 107  size 1143
+    frame 110  size 1130
+    frame 151  size 1193
+    frame 155  size 1161
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 13,
+            "bit_rate": "77254",
+        "bit_rate": "80118",
+            "major_brand": "isom",
+IPPPBBPBBBPPBBPPBBBPBBPPBPPPBPPBPBPPPBPPPBPPPPPP
+
+===== V08 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 320
+[Track1]        ImageHeight                     : 240
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 320
+[Track1]        SourceImageHeight               : 240
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V08/Afamily/A_run1/V08_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=7 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_c
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 874.5 bytes
+    no P-frame reaches 2x the median
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 13,
+            "bit_rate": "126043",
+        "bit_rate": "128779",
+            "major_brand": "isom",
+IBBBPBBPBPPPPBBBPPPBBBPBBPBBBPBPBBPBPPBPPBPBPPBP
+
+===== V09 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 1280
+[Track1]        ImageHeight                     : 720
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : ISO Media file produced by Google Inc. Created on: 05/19/2023.
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 1280
+[Track1]        SourceImageHeight               : 720
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[Track1]        PixelAspectRatio                : 1:1
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V09/Afamily/A_run1/V09_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=22 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_
+    container / stream writer tags:
+                "handler_name": "ISO Media file produced by Google Inc. Created on: 05/19/2023.",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 1942 bytes
+    frame 40  size 6115
+    frame 44  size 4226
+    frame 116  size 4169
+    frame 132  size 4518
+    frame 160  size 4784
+    frame 162  size 6947
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 31,
+            "bit_rate": "177703",
+        "bit_rate": "180856",
+            "major_brand": "isom",
+IBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBPBBPBBPBBBPBBB
+
+===== V10 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 1280
+[Track1]        ImageHeight                     : 720
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 1280
+[Track1]        SourceImageHeight               : 720
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V10/Afamily/A_run1/V10_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=22 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 1621 bytes
+    frame 10  size 3326
+    frame 26  size 3820
+    frame 32  size 3305
+    frame 38  size 4104
+    frame 42  size 3880
+    frame 45  size 3592
+    frame 51  size 3257
+    frame 54  size 3337
+    frame 58  size 4287
+    frame 70  size 3517
+    frame 74  size 3530
+    frame 83  size 3342
+    frame 86  size 3333
+    frame 90  size 4058
+    frame 102  size 3832
+    frame 106  size 3521
+    frame 115  size 3388
+    frame 118  size 3673
+    frame 122  size 4350
+    frame 134  size 3801
+    frame 138  size 3285
+    frame 150  size 3272
+    frame 154  size 4297
+    frame 160  size 3310
+    frame 166  size 4052
+    frame 170  size 3671
+    frame 179  size 3511
+    frame 182  size 3414
+    frame 186  size 5100
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 31,
+            "bit_rate": "388199",
+        "bit_rate": "389928",
+            "major_brand": "isom",
+IPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP
+
+===== V11 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 320
+[Track1]        ImageHeight                     : 240
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 320
+[Track1]        SourceImageHeight               : 240
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[Track1]        PixelAspectRatio                : 1:1
+[ItemList]      ContentCreateDate               : 0
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V11/Afamily/A_run1/V11_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=7 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_c
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 706.5 bytes
+    frame 36  size 1554
+    frame 48  size 1704
+    frame 64  size 1582
+    frame 99  size 1495
+    frame 113  size 2545
+    frame 125  size 1442
+    frame 172  size 1677
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 13,
+            "bit_rate": "63586",
+        "bit_rate": "66684",
+            "major_brand": "isom",
+IBBBPBPBPBBPBBBPBBBPBPBBBPPBPBPBBPBBPBBBPBBBPBBB
+
+===== V12 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 1920
+[Track1]        ImageHeight                     : 1080
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 1920
+[Track1]        SourceImageHeight               : 1080
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[ItemList]      Encoder                         : Lavf63.1.102
+[ItemList]      Comment                         : Create videos with https://clipchamp.com/en/video-editor - free online video editor, video compressor, video converter.
+    full tag list: work/V12/Afamily/A_run1/V12_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=22 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102",
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 21439 bytes
+    frame 115  size 86771
+    frame 156  size 106496
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 40,
+            "bit_rate": "2015326",
+        "bit_rate": "2018547",
+            "major_brand": "isom",
+IBBBPBBBPBBBPBBBPBBPBBBPBPBBPBBBPBBBPBPBPPBBPBBB
+
+===== V13 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 320
+[Track1]        ImageHeight                     : 240
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 320
+[Track1]        SourceImageHeight               : 240
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[Track1]        PixelAspectRatio                : 1:1
+[ItemList]      ContentCreateDate               : 0
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V13/Afamily/A_run1/V13_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=7 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_c
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 1071 bytes
+    frame 39  size 5149
+    frame 46  size 3207
+    frame 61  size 5183
+    frame 79  size 2595
+    frame 83  size 5480
+    frame 100  size 3727
+    frame 120  size 4844
+    frame 127  size 2399
+    frame 137  size 3158
+    frame 156  size 4702
+    frame 174  size 4118
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 13,
+            "bit_rate": "124394",
+        "bit_rate": "127444",
+            "major_brand": "isom",
+IBBBPBBBPBBBPBBBPPBBPBBPBBBPBPBBBPPPBBBPBBPBBBPB
+
+===== V14 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 1280
+[Track1]        ImageHeight                     : 720
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 1280
+[Track1]        SourceImageHeight               : 720
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V14/Afamily/A_run1/V14_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=22 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 6495 bytes
+    no P-frame reaches 2x the median
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 31,
+            "bit_rate": "625794",
+        "bit_rate": "628947",
+            "major_brand": "isom",
+IBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPB
+
+===== V15 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 1280
+[Track1]        ImageHeight                     : 720
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 1280
+[Track1]        SourceImageHeight               : 720
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V15/Afamily/A_run1/V15_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=22 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 5442 bytes
+    frame 56  size 11799
+    frame 58  size 11481
+    frame 64  size 14417
+    frame 84  size 11366
+    frame 96  size 13758
+    frame 125  size 11589
+    frame 163  size 11550
+    frame 168  size 12692
+    frame 170  size 11591
+    frame 182  size 11614
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 31,
+            "bit_rate": "814071",
+        "bit_rate": "816824",
+            "major_brand": "isom",
+IBPPPPPPPBPPPPPBPBBPPPPBPBBPPPPPPPBPBPPPPBPBBPPB
+
+===== V16 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 320
+[Track1]        ImageHeight                     : 240
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 320
+[Track1]        SourceImageHeight               : 240
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[Track1]        PixelAspectRatio                : 1:1
+[ItemList]      ContentCreateDate               : 0
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V16/Afamily/A_run1/V16_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=7 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_c
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 1048 bytes
+    frame 54  size 3305
+    frame 58  size 2910
+    frame 62  size 2974
+    frame 66  size 2881
+    frame 70  size 2557
+    frame 77  size 2592
+    frame 93  size 3084
+    frame 97  size 2661
+    frame 112  size 2504
+    frame 116  size 2761
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 13,
+            "bit_rate": "97453",
+        "bit_rate": "100559",
+            "major_brand": "isom",
+IBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBPB
+
+===== V17 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 1280
+[Track1]        ImageHeight                     : 720
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 1280
+[Track1]        SourceImageHeight               : 720
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[Track1]        PixelAspectRatio                : 1:1
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V17/Afamily/A_run1/V17_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=22 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 7293 bytes
+    frame 4  size 16863
+    frame 27  size 25115
+    frame 53  size 32246
+    frame 78  size 45506
+    frame 82  size 23695
+    frame 86  size 20682
+    frame 99  size 31298
+    frame 103  size 15766
+    frame 123  size 30286
+    frame 127  size 15008
+    frame 147  size 39394
+    frame 151  size 16165
+    frame 173  size 35831
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 31,
+            "bit_rate": "855277",
+        "bit_rate": "858399",
+            "major_brand": "isom",
+IBBBPBPPBBBPBPBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBP
+
+===== V18 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 320
+[Track1]        ImageHeight                     : 240
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 320
+[Track1]        SourceImageHeight               : 240
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[Track1]        PixelAspectRatio                : 1:1
+[ItemList]      ContentCreateDate               : 0
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V18/Afamily/A_run1/V18_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=7 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_c
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 1109 bytes
+    frame 67  size 3064
+    frame 95  size 2261
+    frame 131  size 2256
+    frame 135  size 2742
+    frame 153  size 3208
+    frame 166  size 2886
+    frame 181  size 2813
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 13,
+            "bit_rate": "88031",
+        "bit_rate": "91193",
+            "major_brand": "isom",
+IBBBPBPBPBBBPBBBPBPBBBPBBBPBBPBBBPBBPBPBBBPBBBPB
+
+===== V19 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 320
+[Track1]        ImageHeight                     : 240
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 320
+[Track1]        SourceImageHeight               : 240
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V19/Afamily/A_run1/V19_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=7 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_c
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 1106 bytes
+    no P-frame reaches 2x the median
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 13,
+            "bit_rate": "106685",
+        "bit_rate": "109765",
+            "major_brand": "isom",
+IBPBPBPBPPPPPBBBPBBBPBBBPBBBPBBBPBPBBBPBBBPBBBPB
+
+===== V20 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 1280
+[Track1]        ImageHeight                     : 720
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 1280
+[Track1]        SourceImageHeight               : 720
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V20/Afamily/A_run1/V20_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=22 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 6477 bytes
+    frame 51  size 13392
+    frame 89  size 14187
+    frame 105  size 13176
+    frame 113  size 16075
+    frame 117  size 15338
+    frame 121  size 15237
+    frame 125  size 15596
+    frame 129  size 16080
+    frame 133  size 14382
+    frame 137  size 16397
+    frame 141  size 13438
+    frame 145  size 13756
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 31,
+            "bit_rate": "900624",
+        "bit_rate": "903777",
+            "major_brand": "isom",
+IPBPBPBPBPBPBPBPBPBPBPBPBPBPBPBPBPBPBPBPBPBPBPBP
+
+===== V21 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 1280
+[Track1]        ImageHeight                     : 720
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 1280
+[Track1]        SourceImageHeight               : 720
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V21/Afamily/A_run1/V21_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=22 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "7.833008",
+            "nb_frames": "188",
+        "duration": "7.833008",
+    frames actually listed in frames.csv: 188
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 15729.5 bytes
+    frame 39  size 31477
+    frame 167  size 35452
+    frame 172  size 43717
+    frame 176  size 34437
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 31,
+            "bit_rate": "2311292",
+        "bit_rate": "2314173",
+            "major_brand": "isom",
+IBPPPPBPBBBPPBBPPPBPPPPBPPPPBPPPPPBPPPBPPPBPPPPB
+
+===== V22 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 1280
+[Track1]        ImageHeight                     : 720
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 1280
+[Track1]        SourceImageHeight               : 720
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V22/Afamily/A_run1/V22_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=22 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 3535.5 bytes
+    no P-frame reaches 2x the median
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 31,
+            "bit_rate": "337303",
+        "bit_rate": "340456",
+            "major_brand": "isom",
+IBBBPBBBPBPBBBPBBBPBBBPBPBBBPBPBPBPBPBPBPBBBPBBB
+
+===== V23 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 1280
+[Track1]        ImageHeight                     : 720
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 1280
+[Track1]        SourceImageHeight               : 720
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V23/Afamily/A_run1/V23_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=22 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 5449.5 bytes
+    frame 44  size 29757
+    frame 157  size 28783
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 31,
+            "bit_rate": "513150",
+        "bit_rate": "516239",
+            "major_brand": "isom",
+IBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBPP
+
+===== V24 =====
+
+--- A1  declarations and contradictions (exiftool lines mentioning software, provenance, dates or size)
+[QuickTime]     CreateDate                      : 0000:00:00 00:00:00
+[QuickTime]     ModifyDate                      : 0000:00:00 00:00:00
+[QuickTime]     HandlerType                     : Metadata
+[QuickTime]     HandlerVendorID                 : Apple
+[Track1]        TrackCreateDate                 : 0000:00:00 00:00:00
+[Track1]        TrackModifyDate                 : 0000:00:00 00:00:00
+[Track1]        ImageWidth                      : 1280
+[Track1]        ImageHeight                     : 720
+[Track1]        MediaCreateDate                 : 0000:00:00 00:00:00
+[Track1]        MediaModifyDate                 : 0000:00:00 00:00:00
+[Track1]        HandlerType                     : Video Track
+[Track1]        HandlerDescription              : VideoHandler
+[Track1]        CompressorID                    : avc1
+[Track1]        SourceImageWidth                : 1280
+[Track1]        SourceImageHeight               : 720
+[Track1]        CompressorName                  : Lavc63.1.102 libx264
+[ItemList]      Encoder                         : Lavf63.1.102
+    full tag list: work/V24/Afamily/A_run1/V24_exif.txt
+
+--- A2  re-encoding signature
+    bitstream signature (empty = none found):
+x264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=22 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_
+    container / stream writer tags:
+                "handler_name": "VideoHandler",
+                "encoder": "Lavc63.1.102 libx264"
+            "encoder": "Lavf63.1.102"
+
+--- A3  frame count, rate and duration (format duration is the second "duration" line)
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "time_base": "1/12288",
+            "duration": "8.000000",
+            "nb_frames": "192",
+        "duration": "8.000000",
+    frames actually listed in frames.csv: 192
+
+--- A4  timestamps and trim traces (avg frame rate used: 24)
+            "start_time": "0.000000",
+        "start_time": "0.000000",
+    no gap outside 0.5 to 1.5 frame intervals, no repeats, nothing backward
+
+--- A5  double-encoding footprint (P-frames at least 2x the median P-frame size)
+    median P-frame size: 12694 bytes
+    no P-frame reaches 2x the median
+    keyframes (I) at frame: 0 
+            "profile": "High",
+            "pix_fmt": "yuv420p",
+            "level": 31,
+            "bit_rate": "1053994",
+        "bit_rate": "1057171",
+            "major_brand": "isom",
+IBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBB
+
